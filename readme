@@ -1,0 +1,194 @@
+          <div class="collapse show" id="collapse1" data-bs-parent="#myAccordion">
+
+        
+             <div class="col-lg-3 mt-5">
+            <div class="details d-flex flex-column gap-4">
+              <div
+                class="line d-flex justify-content-between border-2 border-bottom borde-eee"
+              >
+                <p class="text-secondary">Total Flat Space</p>
+                <h5 class="fw-bold">185 m2</h5>
+              </div>
+              <div
+                class="line d-flex justify-content-between border-2 border-bottom borde-eee"
+              >
+                <p class="text-secondary">Floor number</p>
+                <h5 class="fw-bold">26th</h5>
+              </div>
+              <div
+                class="line d-flex justify-content-between border-2 border-bottom borde-eee"
+              >
+                <p class="text-secondary">Number of rooms</p>
+                <h5 class="fw-bold">4</h5>
+              </div>
+              <div
+                class="line d-flex justify-content-between border-2 border-bottom borde-eee"
+              >
+                <p class="text-secondary">Parking Avilable</p>
+                <h5 class="fw-bold">Yes</h5>
+              </div>
+              <div class="line d-flex justify-content-between">
+                <p class="text-secondary">Payment Process</p>
+                <h5 class="fw-bold">Bank</h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 mt-5 text-center">
+            <img
+              src="https://real-state-template-seven.vercel.app/assets/images/deal-01.jpg"
+              loading="lazy"
+            />
+          </div>
+          <div class="col-lg-3 mt-5">
+            <div class="text">
+              <h6 class="fw-bold">Extra Info About Property</h6>
+              <br />
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, do
+                eiusmod tempor pack incididunt ut labore et dolore magna aliqua
+                quised ipsum suspendisse.
+              </p>
+              <br /><br />
+              <p>
+                When you need free CSS templates, you can simply type GooWeb in
+                any search engine website. In addition, you can type GooWeb
+                Portfolio, GooWeb One Page Layouts, etc.
+              </p>
+              <a class="nav-link sechudle p-2" href="#">
+                <span><i class="fa fa-calendar text-center " style="background-color: #f35525;"></i></span> Schedule a visit
+              </a>
+            </div>
+          </div>
+          
+        
+        </div>
+
+
+              <div class="collapse" id="collapse2" data-bs-parent="#myAccordion">
+     <div class="col-lg-3 mt-5">
+            <div class="details d-flex flex-column gap-4">
+              <div
+                class="line d-flex justify-content-between border-2 border-bottom borde-eee"
+              >
+                <p class="text-secondary">Total Flat Space</p>
+                <h5 class="fw-bold">185 m2</h5>
+              </div>
+              <div
+                class="line d-flex justify-content-between border-2 border-bottom borde-eee"
+              >
+                <p class="text-secondary">Floor number</p>
+                <h5 class="fw-bold">26th</h5>
+              </div>
+              <div
+                class="line d-flex justify-content-between border-2 border-bottom borde-eee"
+              >
+                <p class="text-secondary">Number of rooms</p>
+                <h5 class="fw-bold">4</h5>
+              </div>
+              <div
+                class="line d-flex justify-content-between border-2 border-bottom borde-eee"
+              >
+                <p class="text-secondary">Parking Avilable</p>
+                <h5 class="fw-bold">Yes</h5>
+              </div>
+              <div class="line d-flex justify-content-between">
+                <p class="text-secondary">Payment Process</p>
+                <h5 class="fw-bold">Bank</h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 mt-5 text-center">
+            <img
+              src="https://real-state-template-seven.vercel.app/assets/images/deal-01.jpg"
+              loading="lazy"
+            />
+          </div>
+          <div class="col-lg-3 mt-5">
+            <div class="text">
+              <h6 class="fw-bold">Extra Info About Property</h6>
+              <br />
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, do
+                eiusmod tempor pack incididunt ut labore et dolore magna aliqua
+                quised ipsum suspendisse.
+              </p>
+              <br /><br />
+              <p>
+                When you need free CSS templates, you can simply type GooWeb in
+                any search engine website. In addition, you can type GooWeb
+                Portfolio, GooWeb One Page Layouts, etc.
+              </p>
+              <a class="nav-link sechudle p-2" href="#">
+                <span><i class="fa fa-calendar text-center " style="background-color: #f35525;"></i></span> Schedule a visit
+              </a>
+            </div>
+          </div>
+          
+        
+        
+            </div>
+
+
+              <div class="collapse" id="collapse3" data-bs-parent="#myAccordion">
+        
+             <div class="col-lg-3 mt-5">
+            <div class="details d-flex flex-column gap-4">
+              <div
+                class="line d-flex justify-content-between border-2 border-bottom borde-eee"
+              >
+                <p class="text-secondary">Total Flat Space</p>
+                <h5 class="fw-bold">185 m2</h5>
+              </div>
+              <div
+                class="line d-flex justify-content-between border-2 border-bottom borde-eee"
+              >
+                <p class="text-secondary">Floor number</p>
+                <h5 class="fw-bold">26th</h5>
+              </div>
+              <div
+                class="line d-flex justify-content-between border-2 border-bottom borde-eee"
+              >
+                <p class="text-secondary">Number of rooms</p>
+                <h5 class="fw-bold">4</h5>
+              </div>
+              <div
+                class="line d-flex justify-content-between border-2 border-bottom borde-eee"
+              >
+                <p class="text-secondary">Parking Avilable</p>
+                <h5 class="fw-bold">Yes</h5>
+              </div>
+              <div class="line d-flex justify-content-between">
+                <p class="text-secondary">Payment Process</p>
+                <h5 class="fw-bold">Bank</h5>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 mt-5 text-center">
+            <img
+              src="https://real-state-template-seven.vercel.app/assets/images/deal-01.jpg"
+              loading="lazy"
+            />
+          </div>
+          <div class="col-lg-3 mt-5">
+            <div class="text">
+              <h6 class="fw-bold">Extra Info About Property</h6>
+              <br />
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, do
+                eiusmod tempor pack incididunt ut labore et dolore magna aliqua
+                quised ipsum suspendisse.
+              </p>
+              <br /><br />
+              <p>
+                When you need free CSS templates, you can simply type GooWeb in
+                any search engine website. In addition, you can type GooWeb
+                Portfolio, GooWeb One Page Layouts, etc.
+              </p>
+              <a class="nav-link sechudle p-2" href="#">
+                <span><i class="fa fa-calendar text-center " style="background-color: #f35525;"></i></span> Schedule a visit
+              </a>
+            </div>
+          </div>
+          
+        
+            </div>
